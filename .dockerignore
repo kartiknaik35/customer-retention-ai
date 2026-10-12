@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.git/
+.vscode/
+.env
+.pytest_cache/
+data/
+notebook/
+tests/

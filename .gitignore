@@ -18,6 +18,7 @@ data/processed/*
 # Model artifacts
 models/*.pkl
 models/*.joblib
+!models/customer_churn_pipeline.joblib
 
 # Logs
 *.log
